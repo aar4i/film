@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>film</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <div class="graffiti" aria-label="aar4i">
+          <div class="track">
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+            <span>aar4i</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="roll-meta">
+        <span>ROLL 001</span>
+        <span class="roll-dot">·</span>
+        <span>12 FRAMES</span>
+        <span class="roll-dot">·</span>
+        <span>aar4i</span>
+      </div>
+
+      <section class="grid" aria-label="Фото-сетка">
+        <figure class="tile">
+          <div class="media">
+            <div class="bg" style="background-image: url('images/photo-01.jpg');"></div>
+          </div>
+          <span class="tile-num">01</span>
+        </figure>
+        <figure class="tile">
+          <div class="media">
+            <div class="bg bg-up-50" style="background-image: url('images/photo-02.jpg');"></div>
+          </div>
+          <span class="tile-num">02</span>
+        </figure>
+        <figure class="tile">
+          <div class="media">
+            <img src="images/photo-06.jpg" alt="Photo 06" loading="lazy" />
+          </div>
+          <span class="tile-num">03</span>
+        </figure>
+        <figure class="tile wide">
+          <div class="media">
+            <img src="images/photo-04.jpg" alt="Photo 04" loading="lazy" />
+          </div>
+          <span class="tile-num">04</span>
+        </figure>
+        <figure class="tile tall">
+          <div class="media">
+            <img src="images/photo-07.jpg" alt="Photo 07" loading="lazy" />
+          </div>
+          <span class="tile-num">05</span>
+        </figure>
+        <figure class="tile tall force-crop">
+          <div class="media">
+            <img src="images/photo-03.jpg" alt="Photo 03" loading="lazy" />
+          </div>
+          <span class="tile-num">06</span>
+        </figure>
+        <figure class="tile tall">
+          <div class="media">
+            <img src="images/photo-05.jpg" alt="Photo 05" loading="lazy" />
+          </div>
+          <span class="tile-num">07</span>
+        </figure>
+        <figure class="tile tall">
+          <div class="media">
+            <img src="images/photo-08.jpg" alt="Photo 08" loading="lazy" />
+          </div>
+          <span class="tile-num">08</span>
+        </figure>
+        <figure class="tile">
+          <div class="media">
+            <img src="images/photo-09.jpg" alt="Photo 09" loading="lazy" />
+          </div>
+          <span class="tile-num">09</span>
+        </figure>
+        <figure class="tile">
+          <div class="media">
+            <img src="images/photo-10.jpg" alt="Photo 10" loading="lazy" />
+          </div>
+          <span class="tile-num">10</span>
+        </figure>
+        <figure class="tile">
+          <div class="media">
+            <img src="images/photo-11.jpg" alt="Photo 11" loading="lazy" />
+          </div>
+          <span class="tile-num">11</span>
+        </figure>
+        <figure class="tile wide">
+          <div class="media">
+            <img src="images/photo-12.jpg" alt="Photo 12" loading="lazy" />
+          </div>
+          <span class="tile-num">12</span>
+        </figure>
+      </section>
+
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lb-overlay" id="lightbox" aria-hidden="true">
+      <button class="lb-close" id="lb-close" aria-label="Закрыть">✕</button>
+      <button class="lb-arrow lb-prev" id="lb-prev" aria-label="Предыдущее">←</button>
+      <button class="lb-arrow lb-next" id="lb-next" aria-label="Следующее">→</button>
+      <div class="lb-img-wrap">
+        <img class="lb-img" id="lb-img" src="" alt="" />
+      </div>
+      <div class="lb-counter" id="lb-counter">01 / 12</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
